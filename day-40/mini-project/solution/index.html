@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Weather App</title>
+  <style>
+    body { font-family: sans-serif; max-width: 480px; margin: 40px auto; }
+    #status { color: crimson; }
+    #result { padding: 12px; background: #f0f4f8; border-radius: 8px; margin-top: 12px; }
+    #recent button { margin-right: 6px; }
+  </style>
+</head>
+<body>
+  <h1>Weather</h1>
+  <form id="searchForm">
+    <input id="cityInput" type="text" placeholder="City name (e.g. London)" />
+    <button type="submit" id="searchBtn">Search</button>
+  </form>
+
+  <p id="status"></p>
+  <div id="result"></div>
+
+  <p>Recent searches:</p>
+  <div id="recent"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

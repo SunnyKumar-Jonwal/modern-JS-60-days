@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Day 26 Exercises</title>
+  <style>
+    .error { color: crimson; font-size: 0.9em; display: block; }
+  </style>
+</head>
+<body>
+  <h1>Exercise Page</h1>
+  <form id="signupForm" novalidate>
+    <label>Name: <input type="text" id="name" /></label>
+    <span class="error" id="nameError"></span><br />
+
+    <label>Email: <input type="text" id="email" /></label>
+    <span class="error" id="emailError"></span><br />
+
+    <label>Age: <input type="text" id="age" /></label>
+    <span class="error" id="ageError"></span><br />
+
+    <button type="submit">Sign up</button>
+  </form>
+  <p id="result"></p>
+
+  <script src="exercises.js"></script>
+</body>
+</html>

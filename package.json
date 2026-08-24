@@ -1,0 +1,21 @@
+{
+  "name": "learn-javascript-in-60-days",
+  "version": "1.0.0",
+  "description": "A 60-day, self-paced JavaScript curriculum from fundamentals to a full-stack capstone.",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "lint": "eslint .",
+    "test": "jest"
+  },
+  "author": "SunnyKumar Jonwal",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "eslint": "^9.9.0",
+    "globals": "^15.9.0",
+    "jest": "^29.7.0"
+  }
+}

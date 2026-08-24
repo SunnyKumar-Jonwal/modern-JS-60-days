@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Day 24: Bubbling & Delegation</title>
+  <style>
+    #outer { padding: 20px; background: #eee; }
+    #inner { padding: 20px; background: #ccc; }
+  </style>
+</head>
+<body>
+  <h1>Bubbling & Delegation Demo</h1>
+
+  <div id="outer">
+    outer
+    <div id="inner">
+      inner
+      <button id="btn">Click me</button>
+    </div>
+  </div>
+
+  <ul id="itemList">
+    <li>Item A</li>
+    <li>Item B</li>
+    <li>Item C</li>
+  </ul>
+  <button id="addItem">Add new item</button>
+
+  <script src="bubbling.js"></script>
+</body>
+</html>
